@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-server/
+.env
+*.log
+package-lock.json.bak-*
+xiguanpm-inkos-web-*.tgz
+.DS_Store
